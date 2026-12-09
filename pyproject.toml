@@ -1,0 +1,66 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prismmhc"
+version = "1.1.0"
+description = "PrismMHC: cross-scale representation learning for peptide-MHC modelling and multimodal neoantigen prioritization"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [
+  { name = "Chuanxi Xu" },
+  { name = "Guanqiao Zhang" },
+  { name = "Yuxuan Yang" },
+  { name = "Yangwei Jiang" },
+  { name = "Yue Wang" },
+  { name = "Ruhong Zhou", email = "rhzhou@zju.edu.cn" },
+]
+keywords = [
+  "peptide-MHC",
+  "antigen presentation",
+  "neoantigen prioritization",
+  "protein language model",
+  "structural immunology",
+  "immunogenicity",
+]
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.0",
+  "scipy>=1.11",
+  "scikit-learn>=1.4",
+]
+
+[project.optional-dependencies]
+models = [
+  "torch>=2.4",
+  "pytorch-lightning>=2.2",
+  "torchmetrics>=1.4",
+  "esm>=3.2",
+  "transformers>=4.44",
+  "biopython>=1.83",
+  "pyyaml>=6.0",
+]
+web = [
+  "fastapi>=0.115",
+  "uvicorn>=0.30",
+  "pydantic>=2.7",
+]
+all = [
+  "prismmhc[models,web]",
+]
+
+[project.scripts]
+prismmhc = "prismmhc.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/xcx319/PrismMHC"
+Repository = "https://github.com/xcx319/PrismMHC"
+Issues = "https://github.com/xcx319/PrismMHC/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+prismmhc = ["static/*", "static/**/*"]

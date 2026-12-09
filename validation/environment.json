@@ -1,14 +1,22 @@
 {
+  "verified_date": "2026-12-10",
   "python": "3.11",
+  "python_full": "3.11.15",
   "numpy": "2.3.5",
   "pandas": "2.3.3",
   "scipy": "1.17.1",
   "scikit-learn": "1.8.0",
+  "verified_release_files": {
+    "manuscript-2026-11-16": 1353,
+    "manuscript-2026-12-10": 50,
+    "total": 1403
+  },
   "checks": [
-    "Main numerical reproduction",
-    "Python bytecode compilation",
-    "Archive traversal rejection",
-    "Installed file checksum verification",
-    "All Contact metric and contrast interval rows with 1000 bootstrap replicates"
+    "Main numerical reproduction (EL, BA, Structure Joint-A2 v5 Clash-Free, Contact FP16/FP32 L40S timing, IMM, Borch/IMPROVE external survival)",
+    "Archived S250 peptide-only benchmark backward-compatibility check (--section structure_legacy)",
+    "Python bytecode compilation across all modules",
+    "C++17 FP64 geometry kernel build check (structure_joint/fast_geom_cpp.cpp)",
+    "Archive traversal rejection and checksum verification (1,403 files)",
+    "Unit tests (tests/test_inference.py and tests/test_reproduction_logic.py)"
   ]
 }

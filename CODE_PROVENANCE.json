@@ -46,5 +46,401 @@
   "explain.py": {
     "source_relative": "explain.py",
     "sha256": "8d4a0a4dc479018ed97cbfcf2c13d5bb6671b22510045f6623f8da6d2ee9f5d0"
+  },
+  "src/prismmhc/__init__.py": {
+    "source_relative": "src/prismmhc/__init__.py",
+    "sha256": "3a12bb9477b6643e25a80d83b4cacad31e48bf395a64c0370020004f1ab086b8"
+  },
+  "src/prismmhc/__main__.py": {
+    "source_relative": "src/prismmhc/__main__.py",
+    "sha256": "891010f3f2ed7a99d0ee0d24849361c83d4636644986893c5c06b734a28b7473"
+  },
+  "src/prismmhc/api.py": {
+    "source_relative": "src/prismmhc/api.py",
+    "sha256": "d52d3cb3ef0b35badfb9eafc3f777b94649c2c82d42b60d64a7315ae134cdb31"
+  },
+  "src/prismmhc/binding/__init__.py": {
+    "source_relative": "src/prismmhc/binding/__init__.py",
+    "sha256": "5928db4b83445929846c58f58dd4316cecab7947fae42fea2e008615d8f14148"
+  },
+  "src/prismmhc/binding/model.py": {
+    "source_relative": "src/prismmhc/binding/model.py",
+    "sha256": "0e681297cad5b4000af56ad13122fa32bbdf8c68064a59f557ea70482877836b"
+  },
+  "src/prismmhc/binding/predictor.py": {
+    "source_relative": "src/prismmhc/binding/predictor.py",
+    "sha256": "89f093c2827017cc1f4d58a4c2b19d3c86cb3ded404e3f322bdfc486960f2623"
+  },
+  "src/prismmhc/contacts/__init__.py": {
+    "source_relative": "src/prismmhc/contacts/__init__.py",
+    "sha256": "0364e4606a5f948d1e7a8366367e7fd6a5daf6a9113a1f36f22c3053aff90902"
+  },
+  "src/prismmhc/contacts/features.py": {
+    "source_relative": "src/prismmhc/contacts/features.py",
+    "sha256": "5e98abf6024ea8054c100e92c7a0cab19b053e2791e27a6fd1c70c9d12cdee5d"
+  },
+  "src/prismmhc/contacts/model.py": {
+    "source_relative": "src/prismmhc/contacts/model.py",
+    "sha256": "cd2b1b6b309db6e6a3af7937319443ed9d067e0be02a060f3cbda755ea5c18d6"
+  },
+  "src/prismmhc/contacts/predictor.py": {
+    "source_relative": "src/prismmhc/contacts/predictor.py",
+    "sha256": "2a03cbdcc30c77f4d9db3df50e0fb75fcb2e4b47dba7e9fce677cb97c48f3fa5"
+  },
+  "src/prismmhc/immunogenicity/__init__.py": {
+    "source_relative": "src/prismmhc/immunogenicity/__init__.py",
+    "sha256": "b55c09951ed57e66fb0044a2a7eea74917441a93de81a791c84e804c66ce1b13"
+  },
+  "src/prismmhc/immunogenicity/fusion.py": {
+    "source_relative": "src/prismmhc/immunogenicity/fusion.py",
+    "sha256": "a9eef2f2fead8b2d79bd400fc5a46d817f8f7589a13669c83c7b18013334ce9b"
+  },
+  "src/prismmhc/immunogenicity/geometry_graph.py": {
+    "source_relative": "src/prismmhc/immunogenicity/geometry_graph.py",
+    "sha256": "cdcca14180ddb149e9020ce5eeaa3747838633721c324300b7c828bf54c2e4c2"
+  },
+  "src/prismmhc/immunogenicity/graph_model.py": {
+    "source_relative": "src/prismmhc/immunogenicity/graph_model.py",
+    "sha256": "78a022218773b6cdfb143ad023d31a2f69762fbaddb212bd510272b85e9eb474"
+  },
+  "src/prismmhc/immunogenicity/pair_model.py": {
+    "source_relative": "src/prismmhc/immunogenicity/pair_model.py",
+    "sha256": "ef07503e5690a22081b67f4f0bc8b600582d643969c79384f5b9faf5a55fb667"
+  },
+  "src/prismmhc/immunogenicity/predictor.py": {
+    "source_relative": "src/prismmhc/immunogenicity/predictor.py",
+    "sha256": "e59415014b6617c69db46651f7f085a1cf792494b9cefcd38e7f62199d743f64"
+  },
+  "src/prismmhc/immunogenicity/residual.py": {
+    "source_relative": "src/prismmhc/immunogenicity/residual.py",
+    "sha256": "906b02a2705a7522ede71cd45da55913daa47e613a1a0c2b132d1fa30740a137"
+  },
+  "src/prismmhc/resources.py": {
+    "source_relative": "src/prismmhc/resources.py",
+    "sha256": "83b682da1ef303e300bf15e0287d4b8c07e2d659a6517d599bbb87a659986dda"
+  },
+  "src/prismmhc/services.py": {
+    "source_relative": "src/prismmhc/services.py",
+    "sha256": "204e248b64a513b5e5116cb25b0d8f130fae4b130469892cfc2b8b7a0a1c940b"
+  },
+  "src/prismmhc/static/app.js": {
+    "source_relative": "src/prismmhc/static/app.js",
+    "sha256": "c708f4dfce5e3149090a0026986a373cafcb102ac0842b4041db514018ec6eff"
+  },
+  "src/prismmhc/static/index.html": {
+    "source_relative": "src/prismmhc/static/index.html",
+    "sha256": "f6d6d4dc09d7ca33263cfd195856bc8f901d3561790c14b771da5c8c92971868"
+  },
+  "src/prismmhc/static/styles.css": {
+    "source_relative": "src/prismmhc/static/styles.css",
+    "sha256": "e3d226a74fddcc207c819c789d1d6c3534c9d5f22667b2a0a7e429b99383fb14"
+  },
+  "src/prismmhc/structure/__init__.py": {
+    "source_relative": "src/prismmhc/structure/__init__.py",
+    "sha256": "1d03f653bb40c522f513734345d7f8b94611ce47bf9d84be16b6facb161f0fe3"
+  },
+  "src/prismmhc/structure/adapter.py": {
+    "source_relative": "src/prismmhc/structure/adapter.py",
+    "sha256": "fce5d1052c23597014309a21f07fa3959189b84b89f76d60612d7c47104a8967"
+  },
+  "src/prismmhc/structure/atom_heads.py": {
+    "source_relative": "src/prismmhc/structure/atom_heads.py",
+    "sha256": "0579feda79f0f54aad662e81e8a8905d3e1d336777cac2c38e39852e7d388ffd"
+  },
+  "src/prismmhc/structure/backbone.py": {
+    "source_relative": "src/prismmhc/structure/backbone.py",
+    "sha256": "3a3f4c5b60f4ec0fcaac54de1dc4452e646305e76381ab09c84c9f4e506731a9"
+  },
+  "src/prismmhc/structure/chemical_decoder.py": {
+    "source_relative": "src/prismmhc/structure/chemical_decoder.py",
+    "sha256": "4cca53578058e0e48f526ac83e8de6dd59b27d937c584a76c3e1635c7de6d1fb"
+  },
+  "src/prismmhc/structure/chemistry.py": {
+    "source_relative": "src/prismmhc/structure/chemistry.py",
+    "sha256": "ade3527507d5c8b72735589aaecf09be04014578b7bf64202a4a386c0b8671e2"
+  },
+  "src/prismmhc/structure/cuda_graph.py": {
+    "source_relative": "src/prismmhc/structure/cuda_graph.py",
+    "sha256": "2d3868caf94c90f0622d1648f97ebc5691182f27fc82c367c9e5a7a6b39c9b71"
+  },
+  "src/prismmhc/structure/fast_geometry.py": {
+    "source_relative": "src/prismmhc/structure/fast_geometry.py",
+    "sha256": "16066d3a2122c217ee70857c7e1ced5b7e8c16f6787fe4589f66b733b42f10d0"
+  },
+  "src/prismmhc/structure/features.py": {
+    "source_relative": "src/prismmhc/structure/features.py",
+    "sha256": "f011d3f8801ba729e991f7a31340e2ae1f29bcdc98c6628bddfe07c115909780"
+  },
+  "src/prismmhc/structure/flow.py": {
+    "source_relative": "src/prismmhc/structure/flow.py",
+    "sha256": "f4393145caeaa981863c96f50420168bffb0f5c5e3e0348973b761635e5b7d9b"
+  },
+  "src/prismmhc/structure/flow_factory.py": {
+    "source_relative": "src/prismmhc/structure/flow_factory.py",
+    "sha256": "00c0c4aa8d7261bb0d0f4ed6d4d9270f56892f391e95ccabddf857bf1e2be961"
+  },
+  "src/prismmhc/structure/graph_features.py": {
+    "source_relative": "src/prismmhc/structure/graph_features.py",
+    "sha256": "d5e598103295ade673ae2bdeb13b62b7ef1bc6e6ba8a7690f70a6003d2f34b00"
+  },
+  "src/prismmhc/structure/graph_geometry.py": {
+    "source_relative": "src/prismmhc/structure/graph_geometry.py",
+    "sha256": "9e1baf860d0292b8f552ae681ca54ec298bf1dfec2a3da5bb35cd8f4fff69bef"
+  },
+  "src/prismmhc/structure/graph_projector.py": {
+    "source_relative": "src/prismmhc/structure/graph_projector.py",
+    "sha256": "d509b829b087e771c1272ed8a483f285e0f6c6b1ac46f1e4ebba9b1f0eb0dd50"
+  },
+  "src/prismmhc/structure/inputs.py": {
+    "source_relative": "src/prismmhc/structure/inputs.py",
+    "sha256": "77969723f945d4948ded004fe5b4840faff8cbf09572a966b8723c222adf17ac"
+  },
+  "src/prismmhc/structure/integrated_geometry.py": {
+    "source_relative": "src/prismmhc/structure/integrated_geometry.py",
+    "sha256": "e7973e091ff78758dc88ccc6aa8980f188ca72c4f4011ae6369cf66803184f10"
+  },
+  "src/prismmhc/structure/integrated_model.py": {
+    "source_relative": "src/prismmhc/structure/integrated_model.py",
+    "sha256": "f91d4d61a299ae953011c8b76f03a4225fa629851f1d5b58327d25f219047c7c"
+  },
+  "src/prismmhc/structure/mode_reranker.py": {
+    "source_relative": "src/prismmhc/structure/mode_reranker.py",
+    "sha256": "39178e10df8e5f761339f5988df864b09d9212c0752196f85f5ece3fedc4959a"
+  },
+  "src/prismmhc/structure/mode_selection.py": {
+    "source_relative": "src/prismmhc/structure/mode_selection.py",
+    "sha256": "56a4aea53d636d4b063facf131783b4fc196309bd4a1cedabae428d3f67ce9b8"
+  },
+  "src/prismmhc/structure/model.py": {
+    "source_relative": "src/prismmhc/structure/model.py",
+    "sha256": "ba7e2dfc350e86547a00812a527690d3e9b4f9228b5e37ff302c4220012682e5"
+  },
+  "src/prismmhc/structure/precision.py": {
+    "source_relative": "src/prismmhc/structure/precision.py",
+    "sha256": "c514aec5b98758703534b3bd3dcc67c3a67e4f9286fd6ff1ff4af4ebf5063a90"
+  },
+  "src/prismmhc/structure/predictor.py": {
+    "source_relative": "src/prismmhc/structure/predictor.py",
+    "sha256": "7c62294232917ce7dffa3807b9a1973fe721a596baacde7cd863853d51d0adba"
+  },
+  "src/prismmhc/structure/rigid_groups.py": {
+    "source_relative": "src/prismmhc/structure/rigid_groups.py",
+    "sha256": "804540bf4341ef2ff02f9b032afeea81444819b56de23e1679562e51be29ad48"
+  },
+  "src/prismmhc/structure/rollout_sampler.py": {
+    "source_relative": "src/prismmhc/structure/rollout_sampler.py",
+    "sha256": "50d46c6c5dc2ad5de5cfba1f6bbb3985206dae500398e7cbd0d8b2b515f51c2e"
+  },
+  "src/prismmhc/structure/runtime.py": {
+    "source_relative": "src/prismmhc/structure/runtime.py",
+    "sha256": "54fab6b830b6c78692d72273b0f6a377b3c6d41d7ad34b72d984395945c69f0c"
+  },
+  "src/prismmhc/structure/selection.py": {
+    "source_relative": "src/prismmhc/structure/selection.py",
+    "sha256": "1161030c590e5c23a56abfcee9fd9b5f1dd80250c0384a991fb44a5cde3e56d7"
+  },
+  "src/prismmhc/structure/sidechain_chemistry.py": {
+    "source_relative": "src/prismmhc/structure/sidechain_chemistry.py",
+    "sha256": "97bb771e009c82e57df491000eed31daa241eaf0fb42d77ca857ade8805f6ad9"
+  },
+  "src/prismmhc/structure/sidechain_coordinates.py": {
+    "source_relative": "src/prismmhc/structure/sidechain_coordinates.py",
+    "sha256": "7ed8e154015294b2117d341f07ea9d8fd79318714bc3a95563c83a78436539cb"
+  },
+  "src/prismmhc/structure/sidechain_head.py": {
+    "source_relative": "src/prismmhc/structure/sidechain_head.py",
+    "sha256": "88c33fde1ec9e9ebf873110edcc00e0ff9ed1e4d93c1e3a51028c1e31a0ac2e0"
+  },
+  "src/prismmhc/structure/sidechain_modes.py": {
+    "source_relative": "src/prismmhc/structure/sidechain_modes.py",
+    "sha256": "4937c523c34a0e0a67f9cd6b406d4ba4cab90f1866e0a88736dfac481837dee2"
+  },
+  "src/prismmhc/structure/torsion_preserving_geometry.py": {
+    "source_relative": "src/prismmhc/structure/torsion_preserving_geometry.py",
+    "sha256": "3a145b8b88483c0b73a45b66031f5fd167665f62b5b31dd65daccdc64f0cc7b4"
+  },
+  "src/prismmhc/structure/transforms.py": {
+    "source_relative": "src/prismmhc/structure/transforms.py",
+    "sha256": "d7ce7d402c8f3cb6b618de52420997185fa253f150edbc0524cdd5bfb1b38b60"
+  },
+  "src/prismmhc/structure/trunk.py": {
+    "source_relative": "src/prismmhc/structure/trunk.py",
+    "sha256": "8a7373f099798f4d475844dca2e741f479dbf9318b6da2f620b4b192928b8321"
+  },
+  "src/prismmhc/web.py": {
+    "source_relative": "src/prismmhc/web.py",
+    "sha256": "7a5a64fa577e690add382916aa6a383bd9e60a6893ecfd842d67d206c7a657be"
+  },
+  "structure_joint/Makefile": {
+    "source_relative": "structure_joint/Makefile",
+    "sha256": "7cfe109b8c8d743e47cab42d02db7eab483dfa0a2bc6f7a86aaa3a2624c65bf0"
+  },
+  "structure_joint/bench_complex_full_v5.py": {
+    "source_relative": "structure_joint/bench_complex_full_v5.py",
+    "sha256": "b3697f2695aaa320bff3e1dee102d0e8bbda06ced8dc906a89d28be8d11dacea"
+  },
+  "structure_joint/bench_prolif_v5.py": {
+    "source_relative": "structure_joint/bench_prolif_v5.py",
+    "sha256": "e2c0be432d3383aff836487b3863c5d907b9b217e4b9042b5675f770dd7c9248"
+  },
+  "structure_joint/bench_v5_fast_l40s.py": {
+    "source_relative": "structure_joint/bench_v5_fast_l40s.py",
+    "sha256": "763da8cd70c66788904ccc185801de9b8a74369d0acd7f26b0e3ecdd8e571833"
+  },
+  "structure_joint/dataset_a2.py": {
+    "source_relative": "structure_joint/dataset_a2.py",
+    "sha256": "0ee799194cee375db6e89d38551dbb90197d555cb6bb67a18f1aa8358acb67c0"
+  },
+  "structure_joint/dataset_a2_v2.py": {
+    "source_relative": "structure_joint/dataset_a2_v2.py",
+    "sha256": "a3f2c8fc53ca2e15de21c31bc0f98878d0089fcc0308242eb6d948c10812d6c7"
+  },
+  "structure_joint/fast_geom_cpp.cpp": {
+    "source_relative": "structure_joint/fast_geom_cpp.cpp",
+    "sha256": "c72afd280b335d15447f151abddaeb29514037d9fe01872dfaec1e8494903b23"
+  },
+  "structure_joint/fast_geometry_solvers.py": {
+    "source_relative": "structure_joint/fast_geometry_solvers.py",
+    "sha256": "cb72e7262bebcfb4a50338b8021cba493225112e9a4dc704a4b511a49edf3a29"
+  },
+  "structure_joint/losses_a2.py": {
+    "source_relative": "structure_joint/losses_a2.py",
+    "sha256": "e1b36e6c36b78ba63abbed00dc7b0383c77bc7863aaba1453e85228c4c306d64"
+  },
+  "structure_joint/model_a2.py": {
+    "source_relative": "structure_joint/model_a2.py",
+    "sha256": "bd7bbcb19791db46497d40aa9b4d1c1571b69c1335070b2fc6c0346a23eca359"
+  },
+  "structure_joint/prismmhc_fast_engine.py": {
+    "source_relative": "structure_joint/prismmhc_fast_engine.py",
+    "sha256": "a715c14e0c01a0fe04a6fa7a528f887d9c091fadda2243b9da025bec6f2d1eee"
+  },
+  "structure_joint/resolve_iface_clashes_torsion.py": {
+    "source_relative": "structure_joint/resolve_iface_clashes_torsion.py",
+    "sha256": "e60b6378c772c18a54f89ac761e6ba75c5aca72bfda2ee86502d0ebef54a30f0"
+  },
+  "structure_joint/stage2_ar_ensemble.py": {
+    "source_relative": "structure_joint/stage2_ar_ensemble.py",
+    "sha256": "6e8304c316c872a455feaf1f75917aed63058cb15ec5dff97813f5b56efc310d"
+  },
+  "structure_joint/stage2_joint.py": {
+    "source_relative": "structure_joint/stage2_joint.py",
+    "sha256": "8fbf5e6e5d0f314443a817306ae54c1fc0b2a7646d7f2547baa550e5dad34092"
+  },
+  "structure_joint/stage2_joint_v2.py": {
+    "source_relative": "structure_joint/stage2_joint_v2.py",
+    "sha256": "f4ea36d08455e3c630b7a24ba2f872af5af9b15988e0d3cd8df7d7fab1d3faff"
+  },
+  "structure_joint/stage2_joint_v3_ar.py": {
+    "source_relative": "structure_joint/stage2_joint_v3_ar.py",
+    "sha256": "025451952089fbe79946fed6c44ef958e59f9d51509a6763c7ed9f46da9800af"
+  },
+  "structure_joint/stage2_v5_extractor.py": {
+    "source_relative": "structure_joint/stage2_v5_extractor.py",
+    "sha256": "3613cb658c36531599b7f2810683cdc648cd26c700a0acef8fc0bf397a62f9f3"
+  },
+  "structure_joint/stage3_pippack_v3.py": {
+    "source_relative": "structure_joint/stage3_pippack_v3.py",
+    "sha256": "9abdb46857e36f8d7a8a43b2e72e750964031794efa87e4d8fd79531fe682326"
+  },
+  "structure_joint/stage3_train_v3_calibrated.py": {
+    "source_relative": "structure_joint/stage3_train_v3_calibrated.py",
+    "sha256": "56cdf3ccd41ae02553eb914962468c763c66a57f94ccd4106e11ffb047a80e2f"
+  },
+  "structure_joint/stage3_v5_fusion_eval.py": {
+    "source_relative": "structure_joint/stage3_v5_fusion_eval.py",
+    "sha256": "b4b1ad4bc53b1a7e22838a9b4c20b848bbf0ac0366ba1f2f82fbb71d30e42e5c"
+  },
+  "structure_joint/train_unified_adapter_v5.py": {
+    "source_relative": "structure_joint/train_unified_adapter_v5.py",
+    "sha256": "4711ebd82d3e51fe3ffc806cae7057b307e653a656f140b9ee1d4c21202b0cde"
+  },
+  "structure_joint/vendor/path_a_data_v19.py": {
+    "source_relative": "structure_joint/vendor/path_a_data_v19.py",
+    "sha256": "dfcf85216e3cffda71b247aa57486cca3787a9d9ac44c0ad5521200e8ec653de"
+  },
+  "structure_joint/vendor/path_a_geometry.py": {
+    "source_relative": "structure_joint/vendor/path_a_geometry.py",
+    "sha256": "84a19f3e163c94321f6d96021356f0e20e46e708c941dada529c96ebd0ff55b2"
+  },
+  "structure_joint/vendor/path_a_losses_v19.py": {
+    "source_relative": "structure_joint/vendor/path_a_losses_v19.py",
+    "sha256": "90ebb7d24ff1b8abd0e138638903ac45e5dfa2a4df92f7644248ee5a249fc99c"
+  },
+  "structure_joint/vendor/path_a_model.py": {
+    "source_relative": "structure_joint/vendor/path_a_model.py",
+    "sha256": "8586df8079c59558e1927f22ae4b2bb87979c915d4f80ad8d9dae136d74f96a2"
+  },
+  "structure_joint/vendor/path_a_model_v11.py": {
+    "source_relative": "structure_joint/vendor/path_a_model_v11.py",
+    "sha256": "f27f2f4e1560ac7aef973322a1262f84f97a48cb1a9dbb026530020a31096aad"
+  },
+  "structure_joint/vendor/path_a_model_v19.py": {
+    "source_relative": "structure_joint/vendor/path_a_model_v19.py",
+    "sha256": "497e2860219279bb0bed15d9c9ad4593727579e9f0c4fca7e8c7d8285c9bf127"
+  },
+  "structure_joint/vendor/path_a_model_v20.py": {
+    "source_relative": "structure_joint/vendor/path_a_model_v20.py",
+    "sha256": "0ee8185ab1e8edbcf0b049ebc0e52c4332ffb81a349b9358d39d99a382a37ef7"
+  },
+  "structure_joint/vendor/path_a_rigid_groups.py": {
+    "source_relative": "structure_joint/vendor/path_a_rigid_groups.py",
+    "sha256": "507e27d054c82a18f4ccdc26b1e7956c370cc051111cc3c03d10529a5ab555c9"
+  },
+  "scripts/as43_b2709/analyze_multiseed.py": {
+    "source_relative": "scripts/as43_b2709/analyze_multiseed.py",
+    "sha256": "f4b28331f71ab9c51cd2b5864a66ae11fcc2b5e25a23850aadeef90b521a0e9a"
+  },
+  "scripts/as43_b2709/compare_6models_common.py": {
+    "source_relative": "scripts/as43_b2709/compare_6models_common.py",
+    "sha256": "db5b7701bedc6392551fbdfdf8a2fbc7f70eeec9431b3d71966b456af6ef2b8c"
+  },
+  "scripts/as43_b2709/compare_6models_elec.py": {
+    "source_relative": "scripts/as43_b2709/compare_6models_elec.py",
+    "sha256": "647336db64111fd33d232578bf623b977fb201fb65d3fec6cd677f94ad692c94"
+  },
+  "scripts/as43_b2709/compare_6models_geom.py": {
+    "source_relative": "scripts/as43_b2709/compare_6models_geom.py",
+    "sha256": "54b250eb693388ffbeaabcac497f8c86f91627d956a1deac53a25c9edd11f5ff"
+  },
+  "scripts/as43_b2709/compare_6models_prolif.py": {
+    "source_relative": "scripts/as43_b2709/compare_6models_prolif.py",
+    "sha256": "af2f284aaa7c88cecb231c2942d5f2d4eef9f7ac12084014be32a2da8b24fb12"
+  },
+  "scripts/as43_b2709/run_as43_v5cf.py": {
+    "source_relative": "scripts/as43_b2709/run_as43_v5cf.py",
+    "sha256": "ffb83aaf3374bbf4c8cc678941baaaa0eea4d38557f76b3c4777ecff828dd919"
+  },
+  "scripts/benchmark_contact_e2e_l40s.py": {
+    "source_relative": "scripts/benchmark_contact_e2e_l40s.py",
+    "sha256": "6cd8627f20389ebf02f5bc1ef11575e55ba2e302e77d1fb75808835d43c2deb5"
+  },
+  "scripts/evaluate_borch_survival.py": {
+    "source_relative": "scripts/evaluate_borch_survival.py",
+    "sha256": "c0ff4f3ddd34cde8d67ceb2cb538ff1fd44b8e0f054b50a2d25d1b5811e4605a"
+  },
+  "scripts/fetch_release_data.py": {
+    "source_relative": "scripts/fetch_release_data.py",
+    "sha256": "ef3ebe5535616962688c8bc1e1401113d6d443945fbd56bf3f11cc62b96af1da"
+  },
+  "scripts/reproduce_results.py": {
+    "source_relative": "scripts/reproduce_results.py",
+    "sha256": "019575659dae491830a2bd1600662ad6e2f00451aa6293722241e3f56d208117"
+  },
+  "scripts/score_borch_shard.py": {
+    "source_relative": "scripts/score_borch_shard.py",
+    "sha256": "ff23d6f412c57cb3b6f936b4dabfc92738e855d15642a806ab197ba0155fecf2"
+  },
+  "scripts/verify_data.py": {
+    "source_relative": "scripts/verify_data.py",
+    "sha256": "1cc949830d3a8615ef1c7a682447f5d98f944510837a67ba9bd42017af9ea20a"
+  },
+  "tests/test_inference.py": {
+    "source_relative": "tests/test_inference.py",
+    "sha256": "7bf4d8ac1a7f79e14e76c2c0f25d3a52619d1cbbba556cea119d2ce158e99577"
+  },
+  "tests/test_reproduction_logic.py": {
+    "source_relative": "tests/test_reproduction_logic.py",
+    "sha256": "5b5e52ad776e8c17eb1a024d9c8c14b8bd2b0f0e1b7a5481c98ae4101fe23cca"
   }
 }

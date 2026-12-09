@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PrismMHC — Peptide–MHC Modelling and Neoantigen Prioritization Workbench</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+  <script src="/static/vendor/3Dmol-min.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-brand">
+        <svg class="brand-icon" viewBox="0 0 28 28" aria-hidden="true">
+          <polygon points="14,2 25,9 25,19 14,26 3,19 3,9" fill="none" stroke="#7cc4fa" stroke-width="2.2" />
+          <polygon points="14,6 21,14 14,22 7,14" fill="#38bdf8" fill-opacity="0.28" stroke="#bae6fd" stroke-width="1.5" />
+          <circle cx="14" cy="14" r="2.4" fill="#ffffff" />
+        </svg>
+        <div class="brand-titles">
+          <div class="brand-name">PrismMHC Workbench</div>
+          <div class="brand-sub">Cross-Scale Peptide–MHC-I Presentation, Structure, Contact &amp; Immunogenicity Analysis</div>
+        </div>
+      </div>
+      <div class="topbar-status">
+        <span class="status-pill" id="env-badge">Runtime: Linux x86_64 · Python 3.11</span>
+        <span class="status-pill" id="allele-badge">HLA alleles: --</span>
+        <span class="status-pill status-ready" id="service-badge"><span class="dot"></span>Ready</span>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <aside class="sidebar">
+        <div class="nav-group-label">Modules</div>
+        <nav class="nav-list" id="nav-list">
+          <button class="nav-item active" data-tab="binding" id="nav-binding">
+            <span class="nav-num">01</span>
+            <span class="nav-text">EL &amp; BA Prediction</span>
+          </button>
+          <button class="nav-item" data-tab="structure" id="nav-structure">
+            <span class="nav-num">02</span>
+            <span class="nav-text">3D Structure Modelling</span>
+          </button>
+          <button class="nav-item" data-tab="contacts" id="nav-contacts">
+            <span class="nav-num">03</span>
+            <span class="nav-text">Chemical Contact Decoding</span>
+          </button>
+          <button class="nav-item" data-tab="imm" id="nav-imm">
+            <span class="nav-num">04</span>
+            <span class="nav-text">Immunogenicity Scoring</span>
+          </button>
+          <button class="nav-item" data-tab="alleles" id="nav-alleles">
+            <span class="nav-num">05</span>
+            <span class="nav-text">HLA Catalog &amp; Assets</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-footer">
+          <div class="meta-row"><span>Version</span><strong>v1.1</strong></div>
+          <div class="meta-row"><span>Device</span><strong id="sidebar-device">cuda:0</strong></div>
+          <div class="meta-row"><span>Scaffolds</span><strong id="sidebar-scaffolds">--</strong></div>
+          <div class="meta-row"><span>Protocol</span><strong>HTTP / JSON</strong></div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <!-- Module 1: Binding -->
+        <section class="panel-view active" id="view-binding">
+          <div class="page-head">
+            <div>
+              <h1>Presentation &amp; Binding Affinity Prediction</h1>
+              <p>Submit 1–50 canonical 8–15-mer peptides with an HLA-I allele to compute calibrated eluted-ligand presentation probabilities (<code>el_probability</code>), transformed binding affinity (<code>ba_score</code>) and estimated IC50 (nM).</p>
+            </div>
+            <div class="head-actions">
+              <button class="btn btn-secondary" id="btn-binding-example">Load Example Pair</button>
+              <button class="btn btn-secondary" id="btn-binding-load-res">Load Saved CSV</button>
+              <label class="btn btn-secondary file-label">
+                Import CSV
+                <input type="file" id="input-binding-file" accept=".csv" hidden />
+              </label>
+            </div>
+          </div>
+
+          <div class="grid-two-col">
+            <div class="card">
+              <div class="card-header">
+                <h2>Input Parameters</h2>
+                <span class="tag tag-blue">Sequence Ensembles</span>
+              </div>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="binding-allele">HLA-I Allele</label>
+                  <input type="text" id="binding-allele" list="allele-datalist" value="HLA-A*02:01" placeholder="Enter or select HLA allele" />
+                  <datalist id="allele-datalist"></datalist>
+                </div>
+                <div class="field">
+                  <label for="binding-device">Device</label>
+                  <select id="binding-device">
+                    <option value="cuda:0">cuda:0 (GPU)</option>
+                    <option value="cpu">cpu (CPU)</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label for="binding-peptides">Peptide Sequences (one per line, 8–15 canonical amino acids, up to 50)</label>
+                <textarea id="binding-peptides" rows="4" spellcheck="false">ELAGIGILTV</textarea>
+              </div>
+              <div class="card-actions">
+                <span class="hint-text" id="binding-status-text">Status: ready for inference or loading saved results.</span>
+                <button class="btn btn-primary" id="btn-binding-run">Run Prediction</button>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <h2>Selected Pair Summary</h2>
+                <span class="tag tag-slate" id="binding-source-tag">Source: example</span>
+              </div>
+              <div class="metric-row-3">
+                <div class="metric-box">
+                  <div class="metric-label">Presentation (el_probability)</div>
+                  <div class="metric-value text-blue" id="metric-el">--</div>
+                  <div class="metric-sub" id="metric-el-desc">5-member EL ensemble mean (0–1)</div>
+                </div>
+                <div class="metric-box">
+                  <div class="metric-label">Affinity (ba_score)</div>
+                  <div class="metric-value text-teal" id="metric-ba">--</div>
+                  <div class="metric-sub">1 &minus; log(IC50) / log(50000)</div>
+                </div>
+                <div class="metric-box">
+                  <div class="metric-label">Estimated IC50</div>
+                  <div class="metric-value text-navy" id="metric-ic50">--</div>
+                  <div class="metric-sub" id="metric-ic50-desc">nM (lower indicates tighter binding)</div>
+                </div>
+              </div>
+              <div class="affinity-scale">
+                <div class="scale-header">
+                  <span>IC50 Binding Affinity Scale</span>
+                  <span id="affinity-band-label">--</span>
+                </div>
+                <div class="scale-bar-wrap">
+                  <div class="scale-bar">
+                    <div class="seg seg-strong">Strong (&le;50)</div>
+                    <div class="seg seg-bind">Moderate (50–500)</div>
+                    <div class="seg seg-weak">Weak (500–5000)</div>
+                    <div class="seg seg-non">Very weak (&gt;5000 nM)</div>
+                  </div>
+                  <div class="scale-marker" id="affinity-marker" style="left: 28%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h2>Prediction Table</h2>
+              <div class="header-tools">
+                <span class="count-text" id="binding-count-label">0 records</span>
+                <button class="btn btn-secondary btn-sm" id="btn-binding-export">Export CSV</button>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th style="width: 60px;">#</th>
+                    <th>Peptide</th>
+                    <th>HLA Allele</th>
+                    <th>Length</th>
+                    <th>el_probability</th>
+                    <th>ba_score</th>
+                    <th>IC50 (nM)</th>
+                    <th style="width: 170px;">EL Score</th>
+                  </tr>
+                </thead>
+                <tbody id="binding-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- Module 2: Structure -->
+        <section class="panel-view" id="view-structure">
+          <div class="page-head">
+            <div>
+              <h1>All-Atom pMHC-I Structure Modelling (PrismMHC-AA)</h1>
+              <p>Generate and inspect MSA-free all-atom peptide–HLA-I complex PDB structures with interactive 3D cartoon, groove surface, Cα trace and residue coordinate views.</p>
+            </div>
+            <div class="head-actions">
+              <button class="btn btn-secondary" id="btn-struct-load-res">Load Saved PDB</button>
+              <label class="btn btn-secondary file-label">
+                Import Local PDB
+                <input type="file" id="input-struct-file" accept=".pdb,.ent" hidden />
+              </label>
+              <button class="btn btn-secondary" id="btn-struct-export">Download PDB</button>
+            </div>
+          </div>
+
+          <div class="card compact-card">
+            <div class="inline-form">
+              <div class="field inline-field">
+                <label for="struct-peptide">Peptide Sequence</label>
+                <input type="text" id="struct-peptide" value="ELAGIGILTV" />
+              </div>
+              <div class="field inline-field">
+                <label for="struct-allele">HLA-I Allele</label>
+                <input type="text" id="struct-allele" list="allele-datalist" value="HLA-A*02:01" />
+              </div>
+              <div class="field inline-field-sm">
+                <label for="struct-device">Device</label>
+                <select id="struct-device">
+                  <option value="cuda:0">cuda:0</option>
+                </select>
+              </div>
+              <button class="btn btn-primary" id="btn-struct-run">Predict Structure</button>
+            </div>
+          </div>
+
+          <div class="struct-split">
+            <div class="card viewer-card">
+              <div class="card-header">
+                <h2 id="struct-view-title">3D Complex Viewer (Chain A: HLA Groove / Chain C: Peptide)</h2>
+                <div class="viewer-toolbar">
+                  <button class="tool-btn active" data-mode="cartoon" id="mode-cartoon">Cartoon + Sticks</button>
+                  <button class="tool-btn" data-mode="surface" id="mode-surface">Groove Surface</button>
+                  <button class="tool-btn" data-mode="trace" id="mode-trace">Cα Trace</button>
+                  <button class="tool-btn active" id="toggle-labels">Residue Labels</button>
+                  <button class="tool-btn" id="btn-reset-cam">Reset View</button>
+                </div>
+              </div>
+              <div class="mol-stage">
+                <div id="mol-viewer"></div>
+                <div class="mol-legend">
+                  <span><i class="swatch swatch-mhc"></i>Chain A: HLA-I Groove (slate blue)</span>
+                  <span id="legend-pep"><i class="swatch swatch-pep"></i>Chain C: Predicted Peptide (magenta all-atom)</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="card side-info-card">
+              <div class="subtab-bar">
+                <button class="subtab active" data-subtab="residues" id="subtab-residues">Peptide Coordinates</button>
+                <button class="subtab" data-subtab="pdb" id="subtab-pdb">PDB Preview</button>
+              </div>
+
+              <div class="struct-summary-grid">
+                <div class="kv-item"><span>Complex</span><strong id="struct-meta-pair">--</strong></div>
+                <div class="kv-item"><span>HLA Atoms</span><strong id="struct-meta-mhc">--</strong></div>
+                <div class="kv-item"><span>Peptide Atoms</span><strong id="struct-meta-pep">--</strong></div>
+                <div class="kv-item"><span>Source</span><strong id="struct-meta-src">PrismMHC-AA</strong></div>
+              </div>
+
+              <div class="subtab-pane active" id="pane-residues">
+                <div class="table-wrap table-scroll-md">
+                  <table class="data-table compact-table">
+                    <thead>
+                      <tr>
+                        <th>Pos</th>
+                        <th>Residue</th>
+                        <th>Cα X (Å)</th>
+                        <th>Cα Y (Å)</th>
+                        <th>Cα Z (Å)</th>
+                        <th>Heavy Atoms</th>
+                      </tr>
+                    </thead>
+                    <tbody id="struct-res-tbody"></tbody>
+                  </table>
+                </div>
+              </div>
+
+              <div class="subtab-pane" id="pane-pdb">
+                <pre class="code-preview" id="struct-pdb-preview"></pre>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Module 3: Contacts -->
+        <section class="panel-view" id="view-contacts">
+          <div class="page-head">
+            <div>
+              <h1>Residue-Level Chemical Interaction Decoding (PrismMHC-Contact)</h1>
+              <p>Upload a prepared NPZ feature tensor containing 512-D shared descriptors and multi-backbone attention maps to decode six residue-pair interaction probabilities.</p>
+            </div>
+            <div class="head-actions">
+              <label class="btn btn-secondary file-label">
+                Upload NPZ Features
+                <input type="file" id="input-contacts-file" accept=".npz" hidden />
+              </label>
+              <button class="btn btn-primary" id="btn-contacts-example">Run Example Fixture</button>
+              <button class="btn btn-secondary" id="btn-contacts-export">Export CSV</button>
+            </div>
+          </div>
+
+          <div class="summary-strip" id="contacts-summary-strip">
+            <div class="strip-item"><span>Input File</span><strong id="c-meta-file">Not loaded</strong></div>
+            <div class="strip-item"><span>Residue Pairs</span><strong id="c-meta-rows">--</strong></div>
+            <div class="strip-item"><span>Shared Shape</span><strong id="c-meta-shared">--</strong></div>
+            <div class="strip-item"><span>Backbone Groups</span><strong id="c-meta-backbones">--</strong></div>
+            <div class="strip-item"><span>Peak Heavy-Atom Prob</span><strong id="c-meta-peak">--</strong></div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div class="subtab-bar inline-subtabs">
+                <button class="subtab active" data-ctab="heatmap" id="ctab-heatmap">6-Channel Heatmap</button>
+                <button class="subtab" data-ctab="table" id="ctab-table">Probability Table</button>
+              </div>
+              <div class="header-tools" id="contacts-table-tools">
+                <select id="contacts-sort" class="select-sm">
+                  <option value="heavy_desc">Sort by heavy_atom desc</option>
+                  <option value="index_asc">Sort by pair_index asc</option>
+                </select>
+                <select id="contacts-filter" class="select-sm">
+                  <option value="all">All residue pairs</option>
+                  <option value="gt01">heavy_atom &ge; 0.10</option>
+                  <option value="gt05">heavy_atom &ge; 0.50</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="subtab-pane active" id="cpane-heatmap">
+              <div class="heatmap-wrap">
+                <canvas id="contacts-canvas" width="1120" height="390"></canvas>
+              </div>
+              <div class="channel-cards" id="contacts-channel-cards"></div>
+            </div>
+
+            <div class="subtab-pane" id="cpane-table">
+              <div class="table-wrap">
+                <table class="data-table compact-table">
+                  <thead>
+                    <tr>
+                      <th>pair_index</th>
+                      <th>hydrogen_bond</th>
+                      <th>ionic</th>
+                      <th>pi_stacking</th>
+                      <th>hydrophobic</th>
+                      <th>fingerprint</th>
+                      <th>heavy_atom</th>
+                    </tr>
+                  </thead>
+                  <tbody id="contacts-tbody"></tbody>
+                </table>
+              </div>
+              <div class="pagination-bar">
+                <span id="contacts-page-info">Page 1</span>
+                <div class="page-btns">
+                  <button class="btn btn-secondary btn-sm" id="c-prev-page">Prev</button>
+                  <button class="btn btn-secondary btn-sm" id="c-next-page">Next</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Module 4: Immunogenicity -->
+        <section class="panel-view" id="view-imm">
+          <div class="page-head">
+            <div>
+              <h1>Multimodal Immunogenicity Scoring (PrismMHC-IMM)</h1>
+              <p>Upload a prepared NPZ batch containing residue-graph tensors and multimodal views to evaluate the six-member bounded-residual ensemble around the calibrated EL/BA prior.</p>
+            </div>
+            <div class="head-actions">
+              <label class="btn btn-secondary file-label">
+                Upload NPZ Features
+                <input type="file" id="input-imm-file" accept=".npz" hidden />
+              </label>
+              <button class="btn btn-primary" id="btn-imm-example">Run Example Fixture</button>
+              <button class="btn btn-secondary" id="btn-imm-export">Export CSV</button>
+            </div>
+          </div>
+
+          <div class="summary-strip">
+            <div class="strip-item"><span>Input File</span><strong id="imm-meta-file">Not loaded</strong></div>
+            <div class="strip-item"><span>Candidate Pairs</span><strong id="imm-meta-rows">--</strong></div>
+            <div class="strip-item"><span>Ensemble Members</span><strong id="imm-meta-members">--</strong></div>
+            <div class="strip-item"><span>Aggregation</span><strong>Weighted Sigmoid Ensemble</strong></div>
+            <div class="strip-item"><span>Top Score</span><strong id="imm-meta-max">--</strong></div>
+          </div>
+
+          <div class="grid-imm">
+            <div class="card">
+              <div class="card-header">
+                <h2>Candidate Ranking</h2>
+                <span class="tag tag-blue">Sorted by imm_score</span>
+              </div>
+              <div class="chart-wrap">
+                <canvas id="imm-canvas" width="520" height="400"></canvas>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <h2>Ensemble &amp; Member Probabilities</h2>
+                <span class="count-text" id="imm-count-label">0 records</span>
+              </div>
+              <div class="table-wrap">
+                <table class="data-table compact-table">
+                  <thead>
+                    <tr>
+                      <th>Rank</th>
+                      <th>pair_index</th>
+                      <th>imm_score</th>
+                      <th>M1</th>
+                      <th>M2</th>
+                      <th>M3</th>
+                      <th>M4</th>
+                      <th>M5</th>
+                      <th>M6</th>
+                    </tr>
+                  </thead>
+                  <tbody id="imm-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Module 5: Alleles & Assets -->
+        <section class="panel-view" id="view-alleles">
+          <div class="page-head">
+            <div>
+              <h1>HLA Catalog &amp; Local Model Assets</h1>
+              <p>Inspect supported HLA-I sequences, canonical scaffold coverage and packaged model resource checksums, or export the complete allele list.</p>
+            </div>
+            <div class="head-actions">
+              <button class="btn btn-secondary" id="btn-check-assets">Verify Local Assets</button>
+              <a class="btn btn-primary" href="/api/alleles/export" download="alleles.txt">Export alleles.txt</a>
+            </div>
+          </div>
+
+          <div class="grid-assets-top">
+            <div class="card">
+              <div class="card-header">
+                <h2>Runtime Environment</h2>
+                <span class="tag tag-green" id="sys-status-tag">Healthy</span>
+              </div>
+              <div class="kv-list" id="sys-kv-list"></div>
+            </div>
+            <div class="card">
+              <div class="card-header">
+                <h2>Ensemble &amp; Asset Overview</h2>
+                <span class="tag tag-slate" id="asset-check-tag">Configured</span>
+              </div>
+              <div class="asset-modules-grid" id="asset-modules-grid"></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h2>Supported HLA Allele Directory</h2>
+              <div class="header-tools">
+                <div class="filter-pills" id="locus-pills">
+                  <button class="pill active" data-locus="">All</button>
+                  <button class="pill" data-locus="HLA-A">HLA-A</button>
+                  <button class="pill" data-locus="HLA-B">HLA-B</button>
+                  <button class="pill" data-locus="HLA-C">HLA-C</button>
+                  <button class="pill" data-locus="Other">Other MHC-I</button>
+                </div>
+                <input type="text" class="input-sm" id="allele-search" placeholder="Filter allele name..." />
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table compact-table">
+                <thead>
+                  <tr>
+                    <th style="width: 70px;">#</th>
+                    <th>Allele</th>
+                    <th>Locus</th>
+                    <th>Length</th>
+                    <th>Scaffold</th>
+                    <th>Sequence Preview</th>
+                  </tr>
+                </thead>
+                <tbody id="alleles-tbody"></tbody>
+              </table>
+            </div>
+            <div class="pagination-bar">
+              <span id="alleles-page-info">Page 1</span>
+              <div class="page-btns">
+                <button class="btn btn-secondary btn-sm" id="a-prev-page">Prev</button>
+                <button class="btn btn-secondary btn-sm" id="a-next-page">Next</button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

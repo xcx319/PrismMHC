@@ -8,6 +8,8 @@
         "n": 168086,
         "positive": 6146,
         "n_hla": 63,
+        "mean_allele_ap": 0.6571682460040709,
+        "median_allele_ap": 0.6377665497580023,
         "auc": 0.925991783504764,
         "ap": 0.627269592658036,
         "ppvn": 0.6158477058249268
@@ -18,6 +20,8 @@
         "n": 168086,
         "positive": 6146,
         "n_hla": 63,
+        "mean_allele_ap": 0.5807830037506289,
+        "median_allele_ap": 0.5539442674689716,
         "auc": 0.9040569416199553,
         "ap": 0.5490266898447054,
         "ppvn": 0.5506020175724048
@@ -28,6 +32,8 @@
         "n": 168086,
         "positive": 6146,
         "n_hla": 63,
+        "mean_allele_ap": 0.5575449862559702,
+        "median_allele_ap": 0.5212645587204232,
         "auc": 0.891612937237846,
         "ap": 0.5274342675815764,
         "ppvn": 0.525382362512203
@@ -38,6 +44,8 @@
         "n": 143546,
         "positive": 5277,
         "n_hla": 55,
+        "mean_allele_ap": 0.573971911044009,
+        "median_allele_ap": 0.5910196239312517,
         "auc": 0.8896559547540176,
         "ap": 0.48762377570197296,
         "ppvn": 0.5304150085275725
@@ -48,6 +56,8 @@
         "n": 168086,
         "positive": 6146,
         "n_hla": 63,
+        "mean_allele_ap": 0.5636134550276318,
+        "median_allele_ap": 0.5479177965912004,
         "auc": 0.8564052645958351,
         "ap": 0.5196900807212703,
         "ppvn": 0.5366091767002928
@@ -58,6 +68,8 @@
         "n": 168086,
         "positive": 6146,
         "n_hla": 63,
+        "mean_allele_ap": 0.5975071635508195,
+        "median_allele_ap": 0.5821152098952422,
         "auc": 0.8621291643572737,
         "ap": 0.523023177912955,
         "ppvn": 0.5439310120403514
@@ -68,6 +80,8 @@
         "n": 168086,
         "positive": 6146,
         "n_hla": 63,
+        "mean_allele_ap": 0.5320698638690934,
+        "median_allele_ap": 0.5015633941793842,
         "auc": 0.8301241549089082,
         "ap": 0.5158325389509627,
         "ppvn": 0.5301008786202408
@@ -78,6 +92,8 @@
         "n": 143546,
         "positive": 5277,
         "n_hla": 55,
+        "mean_allele_ap": 0.6392413394541326,
+        "median_allele_ap": 0.6360512935520213,
         "auc": 0.9310548655426323,
         "ap": 0.6369727852100384,
         "ppvn": 0.6221337881371992
@@ -88,6 +104,8 @@
         "n": 143546,
         "positive": 5277,
         "n_hla": 55,
+        "mean_allele_ap": 0.5624368720827533,
+        "median_allele_ap": 0.5501911818234512,
         "auc": 0.9037838947143639,
         "ap": 0.5556841786501712,
         "ppvn": 0.5607352662497631
@@ -98,6 +116,8 @@
         "n": 143546,
         "positive": 5277,
         "n_hla": 55,
+        "mean_allele_ap": 0.5354578171279822,
+        "median_allele_ap": 0.5042920055591835,
         "auc": 0.8900032460009112,
         "ap": 0.5251672020765012,
         "ppvn": 0.5218874360432064
@@ -108,6 +128,8 @@
         "n": 143546,
         "positive": 5277,
         "n_hla": 55,
+        "mean_allele_ap": 0.573971911044009,
+        "median_allele_ap": 0.5910196239312517,
         "auc": 0.8896559547540176,
         "ap": 0.48762377570197296,
         "ppvn": 0.5304150085275725
@@ -118,6 +140,8 @@
         "n": 143546,
         "positive": 5277,
         "n_hla": 55,
+        "mean_allele_ap": 0.5403161982463534,
+        "median_allele_ap": 0.5454677383472064,
         "auc": 0.8536333958103846,
         "ap": 0.5194038411134864,
         "ppvn": 0.5342050407428464
@@ -128,6 +152,8 @@
         "n": 143546,
         "positive": 5277,
         "n_hla": 55,
+        "mean_allele_ap": 0.5794098684043486,
+        "median_allele_ap": 0.5783453460050014,
         "auc": 0.8586719589681078,
         "ap": 0.5226000943575286,
         "ppvn": 0.5469016486640137
@@ -138,6 +164,8 @@
         "n": 143546,
         "positive": 5277,
         "n_hla": 55,
+        "mean_allele_ap": 0.5055590869195128,
+        "median_allele_ap": 0.47741815215230493,
         "auc": 0.8239762614698625,
         "ap": 0.504043479592248,
         "ppvn": 0.5218874360432064
@@ -195,71 +223,163 @@
         "ap": 0.703450215642693
       }
     ],
-    "structure": [
-      {
-        "model": "ours",
-        "n": 37,
-        "ca_median": 0.7624145150184631,
-        "allatom_median": 1.6188310384750366,
-        "seconds_median": 0.6594028268009424,
-        "median_target_paired_speedup": 1.0
+    "structure": {
+      "post2021_37": [
+        {
+          "model": "PrismMHC-AA",
+          "n": 37,
+          "ca_median": 0.6819,
+          "heavy_median": 1.6287,
+          "irmsd_median": 0.4953,
+          "dockq_pep_median": 0.8262,
+          "dockq_pep_mean": 0.7767378378378378,
+          "ilddt_median": 0.8358,
+          "ilddt_mean": 0.8239540540540539,
+          "mhc_bb180_median": 0.3909,
+          "mhc_sc_median": 0.9753,
+          "ca_lt1_zero_clash_pct": 64.86486486486487,
+          "clash_free_pct": 100.0,
+          "union_179_clash_free": "179/179",
+          "heldout_165_mhc_bb180_median": 0.375,
+          "heldout_165_mhc_sc_median": 0.9198,
+          "heldout_165_pocket_chi1_pct": 90.24970273483947
+        },
+        {
+          "model": "AlphaFold3",
+          "n": 37,
+          "ca_median": 0.9276,
+          "heavy_median": 1.8224,
+          "irmsd_median": 0.6196,
+          "dockq_pep_median": 0.7777,
+          "dockq_pep_mean": 0.7553837837837837,
+          "ilddt_median": 0.8217,
+          "ilddt_mean": 0.8095351351351351,
+          "mhc_bb180_median": 0.5284,
+          "mhc_sc_median": 1.009,
+          "ca_lt1_zero_clash_pct": 51.35135135135135,
+          "clash_free_pct": 97.2972972972973
+        },
+        {
+          "model": "MHC-Fine",
+          "n": 37,
+          "ca_median": 1.1039,
+          "heavy_median": 2.362,
+          "irmsd_median": 0.6763,
+          "dockq_pep_median": 0.753,
+          "dockq_pep_mean": 0.7331108108108108,
+          "ilddt_median": 0.8088,
+          "ilddt_mean": 0.800989189189189,
+          "mhc_bb180_median": 0.4847,
+          "mhc_sc_median": 0.9871,
+          "ca_lt1_zero_clash_pct": 35.13513513513514,
+          "clash_free_pct": 67.56756756756756
+        },
+        {
+          "model": "AF2-finetune",
+          "n": 37,
+          "ca_median": 1.2236,
+          "heavy_median": 2.2633,
+          "irmsd_median": 0.7713,
+          "dockq_pep_median": 0.6327,
+          "dockq_pep_mean": 0.6076756756756757,
+          "ilddt_median": 0.7219,
+          "ilddt_mean": 0.7087810810810811,
+          "mhc_bb180_median": 0.5842,
+          "mhc_sc_median": 1.085,
+          "ca_lt1_zero_clash_pct": 16.216216216216218,
+          "clash_free_pct": 67.56756756756756
+        },
+        {
+          "model": "tFold-pMHC",
+          "n": 37,
+          "ca_median": 1.0387,
+          "heavy_median": 2.2583,
+          "irmsd_median": 0.5987,
+          "dockq_pep_median": 0.7519,
+          "dockq_pep_mean": 0.7255135135135136,
+          "ilddt_median": 0.791,
+          "ilddt_mean": 0.7792216216216217,
+          "mhc_bb180_median": 0.4029,
+          "mhc_sc_median": 1.0972,
+          "ca_lt1_zero_clash_pct": 13.513513513513514,
+          "clash_free_pct": 24.324324324324326
+        },
+        {
+          "model": "PANDORA",
+          "n": 37,
+          "ca_median": 1.2008,
+          "heavy_median": 2.5142,
+          "irmsd_median": 0.7222,
+          "dockq_pep_median": 0.7017,
+          "dockq_pep_mean": 0.698591891891892,
+          "ilddt_median": 0.7761,
+          "ilddt_mean": 0.774835135135135,
+          "mhc_bb180_median": 0.512,
+          "mhc_sc_median": 1.2517,
+          "ca_lt1_zero_clash_pct": 37.83783783783784,
+          "clash_free_pct": 100.0
+        }
+      ],
+      "paired_wilcoxon_vs_ours_post2021_37": {
+        "AlphaFold3": {
+          "ca": 0.08552214417431969,
+          "hv": 0.2946861638483824,
+          "irmsd": 0.013285016742884181,
+          "mbb_180": 1.4551915228366852e-10,
+          "dockq_pep": 0.7801678865749354,
+          "ilddt": 0.4371854576152273
+        },
+        "MHC-Fine": {
+          "ca": 0.0007769909570924938,
+          "hv": 0.00794298057735432,
+          "irmsd": 0.0005286230589263141,
+          "mbb_180": 4.0236045606434345e-08,
+          "dockq_pep": 0.01007952104555443,
+          "ilddt": 0.006860146357212216
+        },
+        "AF2-finetune": {
+          "ca": 6.513437256217003e-07,
+          "hv": 4.736710980068892e-05,
+          "irmsd": 1.8866558093577623e-07,
+          "mbb_180": 6.257323548197746e-10,
+          "dockq_pep": 4.4674379751086235e-09,
+          "ilddt": 4.802132025361061e-10
+        },
+        "tFold-pMHC": {
+          "ca": 0.0013479328918037936,
+          "hv": 0.02534491643018555,
+          "irmsd": 0.007566579879494384,
+          "mbb_180": 0.02640274581790436,
+          "dockq_pep": 0.0008805757679510862,
+          "ilddt": 0.00013107613127069404
+        },
+        "PANDORA": {
+          "ca": 0.003158962179441005,
+          "hv": 0.0006020282307872549,
+          "irmsd": 0.0011257036967435852,
+          "mbb_180": 1.4551915228366852e-11,
+          "dockq_pep": 0.002399320452241227,
+          "ilddt": 0.00033087968768086284
+        }
       },
-      {
-        "model": "af3",
-        "n": 37,
-        "ca_median": 0.930079008849194,
-        "ca_paired_wilcoxon_p": 0.01519277501211036,
-        "allatom_median": 1.8126999179178007,
-        "allatom_paired_wilcoxon_p": 0.03489584955968894,
-        "seconds_median": 30.955891302,
-        "seconds_paired_wilcoxon_p": 1.4551915228366852e-11,
-        "median_target_paired_speedup": 46.971284725888665
+      "heldout_165_groove_wins_vs_af3": "158/165",
+      "runtime_l40s": {
+        "gpu": "NVIDIA L40S",
+        "af3_reference_s": 30.956,
+        "b1_e2e_median_s": 0.8755,
+        "b1_speedup_vs_af3": 35.36,
+        "b8_e2e_per_complex_s": 0.4236,
+        "b8_speedup_vs_af3": 73.07,
+        "b8_peak_vram_gb": 2.68
       },
-      {
-        "model": "mhcfine",
-        "n": 37,
-        "ca_median": 1.1000605707608877,
-        "ca_paired_wilcoxon_p": 0.0004335786070441827,
-        "allatom_median": 2.4544408489633907,
-        "allatom_paired_wilcoxon_p": 0.00011242658365517855,
-        "seconds_median": 21.62136803,
-        "seconds_paired_wilcoxon_p": 1.4551915228366852e-11,
-        "median_target_paired_speedup": 32.81882789347959
-      },
-      {
-        "model": "motmaen",
-        "n": 37,
-        "ca_median": 1.227049886607882,
-        "ca_paired_wilcoxon_p": 2.158049028366804e-08,
-        "allatom_median": 2.34790952769268,
-        "allatom_paired_wilcoxon_p": 3.565073711797595e-07,
-        "seconds_median": 7.902857271,
-        "seconds_paired_wilcoxon_p": 1.4551915228366852e-11,
-        "median_target_paired_speedup": 12.038198402311062
-      },
-      {
-        "model": "pandora",
-        "n": 37,
-        "ca_median": 1.2349936506275112,
-        "ca_paired_wilcoxon_p": 2.9613147489726543e-08,
-        "allatom_median": 2.884582543167117,
-        "allatom_paired_wilcoxon_p": 2.459273673593998e-09,
-        "seconds_median": 95.711172936,
-        "seconds_paired_wilcoxon_p": 1.4551915228366852e-11,
-        "median_target_paired_speedup": 143.3966859064373
-      },
-      {
-        "model": "tfold",
-        "n": 37,
-        "ca_median": 1.0407533378241456,
-        "ca_paired_wilcoxon_p": 0.002268537733471021,
-        "allatom_median": 2.306129248265129,
-        "allatom_paired_wilcoxon_p": 0.0006844939780421555,
-        "seconds_median": 2.028515538,
-        "seconds_paired_wilcoxon_p": 1.4551915228366852e-11,
-        "median_target_paired_speedup": 3.0774975048836994
+      "prolif_post2021_backbone_hb_f1": {
+        "PrismMHC-AA_micro_f1": 0.7678,
+        "AlphaFold3_micro_f1": 0.703,
+        "PrismMHC-AA_per_complex_mean_f1": 0.7527,
+        "AlphaFold3_per_complex_mean_f1": 0.6897,
+        "paired_wilcoxon_p": 0.00984
       }
-    ],
+    },
     "imm": {
       "cohorts": [
         {
@@ -290,14 +410,614 @@
       "patient_metrics": {
         "patients": 70,
         "positive_patients": 53,
+        "multi_neoantigen_patients": 20,
         "mean_ap": 0.2667157655467254,
         "median_ap": 0.1274907489532166,
+        "top1_capture_count": 13,
+        "top1_capture_pct": 24.528301886792452,
+        "nns20": 25.641509433962263,
+        "success34": 37,
+        "success34_pct": 69.81132075471697,
+        "polyspecific_2hit_at_100": 20,
         "hits20": 53,
         "success20": 34,
         "hits50": 73,
         "success50": 44,
         "hits100": 86,
         "success100": 47
+      }
+    },
+    "contact_timing": {
+      "gpu": "NVIDIA L40S",
+      "fp16_b8_groove34_ms_per_complex": 52.00636442191353,
+      "fp16_b8_groove34_speedup_vs_af3": 595.2348398911788,
+      "fp16_b8_peak_vram_gb": 9.227013111114502,
+      "fp16_b8_full180_ms_per_complex": 54.11775590624757,
+      "fp32_tf32_b8_groove34_ms_per_complex": 86.95952333982859,
+      "fp16_replay_union_fp_ap": 0.8852248410171573,
+      "fp16_replay_heavy45_ap": 0.9343780272390472
+    },
+    "borch_survival": {
+      "cohort": {
+        "patients": 70,
+        "candidate_pmhcs": 29484,
+        "unique_pairs": 29216,
+        "alleles": 23,
+        "os_events": 47,
+        "pfs_events": 55
+      },
+      "allele_rank_protocol": [
+        {
+          "model": "PrismMHC-IMM",
+          "n_patients": 70,
+          "n_high": 35,
+          "n_low": 35,
+          "os": {
+            "events": 47,
+            "hr": 0.5456511743088784,
+            "ci95_low": 0.30380799686089055,
+            "ci95_high": 0.9800110829899807,
+            "logrank_stat": 4.224739237905795,
+            "logrank_p": 0.03983874033931987,
+            "median_high": 22.8,
+            "median_low": 8.5094220008
+          },
+          "pfs": {
+            "events": 55,
+            "hr": 0.4965044071091966,
+            "ci95_low": 0.28745976228871895,
+            "ci95_high": 0.8575691579096846,
+            "logrank_stat": 6.502071203663542,
+            "logrank_p": 0.010774890121030573,
+            "median_high": 5.83,
+            "median_low": 3.0555067416
+          }
+        },
+        {
+          "model": "MHCflurry-2.2",
+          "n_patients": 70,
+          "n_high": 35,
+          "n_low": 35,
+          "os": {
+            "events": 47,
+            "hr": 0.5456511743088784,
+            "ci95_low": 0.30380799686089055,
+            "ci95_high": 0.9800110829899807,
+            "logrank_stat": 4.224739237905795,
+            "logrank_p": 0.03983874033931987,
+            "median_high": 22.8,
+            "median_low": 8.5094220008
+          },
+          "pfs": {
+            "events": 55,
+            "hr": 0.4965044071091966,
+            "ci95_low": 0.28745976228871895,
+            "ci95_high": 0.8575691579096846,
+            "logrank_stat": 6.502071203663542,
+            "logrank_p": 0.010774890121030573,
+            "median_high": 5.83,
+            "median_low": 3.0555067416
+          }
+        },
+        {
+          "model": "MHCnuggets-2.4",
+          "n_patients": 70,
+          "n_high": 35,
+          "n_low": 35,
+          "os": {
+            "events": 47,
+            "hr": 0.5623088918700138,
+            "ci95_low": 0.31319888206067276,
+            "ci95_high": 1.009554337473115,
+            "logrank_stat": 3.812226856956531,
+            "logrank_p": 0.0508797637384352,
+            "median_high": 22.8,
+            "median_low": 8.7394063792
+          },
+          "pfs": {
+            "events": 55,
+            "hr": 0.5236977151656658,
+            "ci95_low": 0.3035379992917297,
+            "ci95_high": 0.9035418877033211,
+            "logrank_stat": 5.5431315304731905,
+            "logrank_p": 0.018553353891678233,
+            "median_high": 5.5524799928,
+            "median_low": 3.13
+          }
+        },
+        {
+          "model": "NetMHCpan-4.1 EL",
+          "n_patients": 70,
+          "n_high": 35,
+          "n_low": 35,
+          "os": {
+            "events": 47,
+            "hr": 0.567947400258727,
+            "ci95_low": 0.3163441498374587,
+            "ci95_high": 1.0196624455561576,
+            "logrank_stat": 3.677111071502702,
+            "logrank_p": 0.0551643537953449,
+            "median_high": 22.8,
+            "median_low": 8.7394063792
+          },
+          "pfs": {
+            "events": 55,
+            "hr": 0.5191365787444371,
+            "ci95_low": 0.3009322526964276,
+            "ci95_high": 0.8955596649267976,
+            "logrank_stat": 5.704451439960328,
+            "logrank_p": 0.01692194289650705,
+            "median_high": 5.5524799928,
+            "median_low": 3.13
+          }
+        },
+        {
+          "model": "BigMHC-EL",
+          "n_patients": 70,
+          "n_high": 35,
+          "n_low": 35,
+          "os": {
+            "events": 47,
+            "hr": 0.567947400258727,
+            "ci95_low": 0.3163441498374587,
+            "ci95_high": 1.0196624455561576,
+            "logrank_stat": 3.677111071502702,
+            "logrank_p": 0.0551643537953449,
+            "median_high": 22.8,
+            "median_low": 8.7394063792
+          },
+          "pfs": {
+            "events": 55,
+            "hr": 0.5191365787444371,
+            "ci95_low": 0.3009322526964276,
+            "ci95_high": 0.8955596649267976,
+            "logrank_stat": 5.704451439960328,
+            "logrank_p": 0.01692194289650705,
+            "median_high": 5.5524799928,
+            "median_low": 3.13
+          }
+        },
+        {
+          "model": "BigMHC-IM",
+          "n_patients": 70,
+          "n_high": 35,
+          "n_low": 35,
+          "os": {
+            "events": 47,
+            "hr": 0.567947400258727,
+            "ci95_low": 0.3163441498374587,
+            "ci95_high": 1.0196624455561576,
+            "logrank_stat": 3.677111071502702,
+            "logrank_p": 0.0551643537953449,
+            "median_high": 22.8,
+            "median_low": 8.7394063792
+          },
+          "pfs": {
+            "events": 55,
+            "hr": 0.5191365787444371,
+            "ci95_low": 0.3009322526964276,
+            "ci95_high": 0.8955596649267976,
+            "logrank_stat": 5.704451439960328,
+            "logrank_p": 0.01692194289650705,
+            "median_high": 5.5524799928,
+            "median_low": 3.13
+          }
+        },
+        {
+          "model": "BigMHC-ELIM",
+          "n_patients": 70,
+          "n_high": 35,
+          "n_low": 35,
+          "os": {
+            "events": 47,
+            "hr": 0.567947400258727,
+            "ci95_low": 0.3163441498374587,
+            "ci95_high": 1.0196624455561576,
+            "logrank_stat": 3.677111071502702,
+            "logrank_p": 0.0551643537953449,
+            "median_high": 22.8,
+            "median_low": 8.7394063792
+          },
+          "pfs": {
+            "events": 55,
+            "hr": 0.5191365787444371,
+            "ci95_low": 0.3009322526964276,
+            "ci95_high": 0.8955596649267976,
+            "logrank_stat": 5.704451439960328,
+            "logrank_p": 0.01692194289650705,
+            "median_high": 5.5524799928,
+            "median_low": 3.13
+          }
+        },
+        {
+          "model": "PRIME-2.1",
+          "n_patients": 70,
+          "n_high": 35,
+          "n_low": 35,
+          "os": {
+            "events": 47,
+            "hr": 0.6441377435737167,
+            "ci95_low": 0.36090994112978625,
+            "ci95_high": 1.1496314881141854,
+            "logrank_stat": 2.24882869386282,
+            "logrank_p": 0.13371558183305884,
+            "median_high": 20.1,
+            "median_low": 8.7394063792
+          },
+          "pfs": {
+            "events": 55,
+            "hr": 0.5928022043525055,
+            "ci95_low": 0.3459705675586121,
+            "ci95_high": 1.015735112859435,
+            "logrank_stat": 3.6701185210737775,
+            "logrank_p": 0.0553962448194647,
+            "median_high": 5.5524799928,
+            "median_low": 3.13
+          }
+        }
+      ],
+      "raw_sum_protocol": [
+        {
+          "model": "PrismMHC-IMM",
+          "n_patients": 70,
+          "n_high": 35,
+          "n_low": 35,
+          "os": {
+            "events": 47,
+            "hr": 0.6505484642840816,
+            "ci95_low": 0.3644992424645602,
+            "ci95_high": 1.1610814374285714,
+            "logrank_stat": 2.1472417852768415,
+            "logrank_p": 0.14282627376513976,
+            "median_high": 20.1,
+            "median_low": 8.7394063792
+          },
+          "pfs": {
+            "events": 55,
+            "hr": 0.587634886865099,
+            "ci95_low": 0.3430003762509633,
+            "ci95_high": 1.0067474678462192,
+            "logrank_stat": 3.799853165422375,
+            "logrank_p": 0.05125707762482975,
+            "median_high": 5.5524799928,
+            "median_low": 3.13
+          }
+        },
+        {
+          "model": "MHCflurry-2.2",
+          "n_patients": 70,
+          "n_high": 35,
+          "n_low": 35,
+          "os": {
+            "events": 47,
+            "hr": 0.7626034111660414,
+            "ci95_low": 0.42898945366822483,
+            "ci95_high": 1.3556602796390809,
+            "logrank_stat": 0.8576557409970234,
+            "logrank_p": 0.3543955483409784,
+            "median_high": 19.2529779632,
+            "median_low": 11.6306385648
+          },
+          "pfs": {
+            "events": 55,
+            "hr": 0.6946453029855567,
+            "ci95_low": 0.4075094548636019,
+            "ci95_high": 1.1841003716623086,
+            "logrank_stat": 1.7897822230568747,
+            "logrank_p": 0.18095269913044223,
+            "median_high": 3.9754442552,
+            "median_low": 3.27
+          }
+        },
+        {
+          "model": "MHCnuggets-2.4",
+          "n_patients": 70,
+          "n_high": 35,
+          "n_low": 35,
+          "os": {
+            "events": 47,
+            "hr": 0.7653371707532111,
+            "ci95_low": 0.4305121194100702,
+            "ci95_high": 1.360567934159831,
+            "logrank_stat": 0.8349703783260631,
+            "logrank_p": 0.3608392185886795,
+            "median_high": 19.2529779632,
+            "median_low": 11.6306385648
+          },
+          "pfs": {
+            "events": 55,
+            "hr": 0.6884230380659861,
+            "ci95_low": 0.40387279844428436,
+            "ci95_high": 1.1734543182050472,
+            "logrank_stat": 1.8913946089543328,
+            "logrank_p": 0.1690447074357051,
+            "median_high": 3.9754442552,
+            "median_low": 3.13
+          }
+        },
+        {
+          "model": "NetMHCpan-4.1 EL",
+          "n_patients": 70,
+          "n_high": 35,
+          "n_low": 35,
+          "os": {
+            "events": 47,
+            "hr": 0.7946252613709428,
+            "ci95_low": 0.4470814808920757,
+            "ci95_high": 1.4123360796535978,
+            "logrank_stat": 0.6163517558837026,
+            "logrank_p": 0.43240623593813277,
+            "median_high": 19.2529779632,
+            "median_low": 12.1
+          },
+          "pfs": {
+            "events": 55,
+            "hr": 0.7166601170184909,
+            "ci95_low": 0.4207258145123421,
+            "ci95_high": 1.2207516287543856,
+            "logrank_stat": 1.505378738245385,
+            "logrank_p": 0.21984560637753853,
+            "median_high": 3.9,
+            "median_low": 3.27
+          }
+        },
+        {
+          "model": "BigMHC-EL",
+          "n_patients": 70,
+          "n_high": 35,
+          "n_low": 35,
+          "os": {
+            "events": 47,
+            "hr": 0.7890684844574398,
+            "ci95_low": 0.4445594254562025,
+            "ci95_high": 1.4005530813457057,
+            "logrank_stat": 0.6579339996324891,
+            "logrank_p": 0.41729026794918733,
+            "median_high": 15.3760984416,
+            "median_low": 11.6306385648
+          },
+          "pfs": {
+            "events": 55,
+            "hr": 0.7125045434938312,
+            "ci95_low": 0.41829557554003577,
+            "ci95_high": 1.2136459340836694,
+            "logrank_stat": 1.5502615218497875,
+            "logrank_p": 0.21309683732247173,
+            "median_high": 3.9,
+            "median_low": 3.27
+          }
+        },
+        {
+          "model": "BigMHC-IM",
+          "n_patients": 70,
+          "n_high": 35,
+          "n_low": 35,
+          "os": {
+            "events": 47,
+            "hr": 0.8442343901772057,
+            "ci95_low": 0.47608093539767044,
+            "ci95_high": 1.4970809636864235,
+            "logrank_stat": 0.3365154368564909,
+            "logrank_p": 0.5618475168814706,
+            "median_high": 19.2529779632,
+            "median_low": 12.1
+          },
+          "pfs": {
+            "events": 55,
+            "hr": 0.7884675497330623,
+            "ci95_low": 0.46386999543942603,
+            "ci95_high": 1.3402054090459936,
+            "logrank_stat": 0.7639172106073048,
+            "logrank_p": 0.38210541494880423,
+            "median_high": 3.9,
+            "median_low": 3.27
+          }
+        },
+        {
+          "model": "BigMHC-ELIM",
+          "n_patients": 70,
+          "n_high": 35,
+          "n_low": 35,
+          "os": {
+            "events": 47,
+            "hr": 0.9624069946467643,
+            "ci95_low": 0.542867966836581,
+            "ci95_high": 1.7061740237545424,
+            "logrank_stat": 0.017208572592952148,
+            "logrank_p": 0.8956317705924697,
+            "median_high": 12.2877367888,
+            "median_low": 14.0
+          },
+          "pfs": {
+            "events": 55,
+            "hr": 0.8263421530408034,
+            "ci95_low": 0.48635616499132756,
+            "ci95_high": 1.4039944449029171,
+            "logrank_stat": 0.49694757058833766,
+            "logrank_p": 0.4808444124300467,
+            "median_high": 3.9,
+            "median_low": 3.27
+          }
+        },
+        {
+          "model": "PRIME-2.1",
+          "n_patients": 70,
+          "n_high": 35,
+          "n_low": 35,
+          "os": {
+            "events": 47,
+            "hr": 0.6441377435737167,
+            "ci95_low": 0.36090994112978625,
+            "ci95_high": 1.1496314881141854,
+            "logrank_stat": 2.24882869386282,
+            "logrank_p": 0.13371558183305884,
+            "median_high": 20.1,
+            "median_low": 8.7394063792
+          },
+          "pfs": {
+            "events": 55,
+            "hr": 0.5928022043525055,
+            "ci95_low": 0.3459705675586121,
+            "ci95_high": 1.015735112859435,
+            "logrank_stat": 3.6701185210737775,
+            "logrank_p": 0.0553962448194647,
+            "median_high": 5.5524799928,
+            "median_low": 3.13
+          }
+        }
+      ],
+      "tmb": {
+        "model": "TMB (mut_load)",
+        "n_patients": 70,
+        "n_high": 35,
+        "n_low": 35,
+        "os": {
+          "events": 47,
+          "hr": 0.6296450083054465,
+          "ci95_low": 0.3524719653396295,
+          "ci95_high": 1.1247783525193495,
+          "logrank_stat": 2.483085682179984,
+          "logrank_p": 0.11507628828258912,
+          "median_high": 19.2529779632,
+          "median_low": 8.7394063792
+        },
+        "pfs": {
+          "events": 55,
+          "hr": 0.5842619780100552,
+          "ci95_low": 0.33993298078632556,
+          "ci95_high": 1.0042039997372159,
+          "logrank_stat": 3.8618476538768136,
+          "logrank_p": 0.04939590364984192,
+          "median_high": 3.9754442552,
+          "median_low": 3.0555067416
+        }
+      },
+      "cross_allele_drift": {
+        "PrismMHC-IMM": {
+          "n_alleles": 23,
+          "min_allele_mean": 0.3565261030266616,
+          "max_allele_mean": 0.6393676736857885,
+          "max_min_ratio": 1.7933264023531414
+        },
+        "MHCflurry-2.2": {
+          "n_alleles": 23,
+          "min_allele_mean": 0.1643774787683986,
+          "max_allele_mean": 0.5532367899478419,
+          "max_min_ratio": 3.3656483485023565
+        },
+        "MHCnuggets-2.4": {
+          "n_alleles": 23,
+          "min_allele_mean": 0.1574075734962749,
+          "max_allele_mean": 0.519450478193471,
+          "max_min_ratio": 3.3000348500116097
+        },
+        "NetMHCpan-4.1 EL": {
+          "n_alleles": 23,
+          "min_allele_mean": 0.16769997716460514,
+          "max_allele_mean": 0.457957641025641,
+          "max_min_ratio": 2.7308151662783757
+        },
+        "BigMHC-EL": {
+          "n_alleles": 23,
+          "min_allele_mean": 0.04559843458854805,
+          "max_allele_mean": 0.3301239385505128,
+          "max_min_ratio": 7.239808592758637
+        },
+        "BigMHC-IM": {
+          "n_alleles": 23,
+          "min_allele_mean": 0.010201000589140927,
+          "max_allele_mean": 0.7563662789477124,
+          "max_min_ratio": 74.14628323351656
+        },
+        "BigMHC-ELIM": {
+          "n_alleles": 23,
+          "min_allele_mean": 0.005080288863539626,
+          "max_allele_mean": 0.10535444218188947,
+          "max_min_ratio": 20.737884205364875
+        },
+        "PRIME-2.1": {
+          "n_alleles": 23,
+          "min_allele_mean": 0.028308710296684116,
+          "max_allele_mean": 0.0502604795573317,
+          "max_min_ratio": 1.775442223633157
+        }
+      },
+      "prismmhc_imm_tumour_strata": {
+        "MM": {
+          "n_patients": 26,
+          "n_high": 13,
+          "n_low": 13,
+          "os": {
+            "events": 17,
+            "hr": 0.4594269574777133,
+            "ci95_low": 0.17343798403047492,
+            "ci95_high": 1.2169948263475017,
+            "logrank_stat": 2.5683842600012907,
+            "logrank_p": 0.10901903062790226,
+            "median_high": 32.1,
+            "median_low": 14.0
+          },
+          "pfs": {
+            "events": 20,
+            "hr": 0.4401264263264538,
+            "ci95_low": 0.176994851439364,
+            "ci95_high": 1.0944457964488203,
+            "logrank_stat": 3.226207102076061,
+            "logrank_p": 0.07246835035575377,
+            "median_high": 11.3,
+            "median_low": 3.73
+          }
+        },
+        "mUC": {
+          "n_patients": 24,
+          "n_high": 12,
+          "n_low": 12,
+          "os": {
+            "events": 17,
+            "hr": 0.8424551094434541,
+            "ci95_low": 0.32244847065657367,
+            "ci95_high": 2.2010667626434066,
+            "logrank_stat": 0.12270002749145997,
+            "logrank_p": 0.7261243433095532,
+            "median_high": 10.8749756072,
+            "median_low": 11.6306385648
+          },
+          "pfs": {
+            "events": 19,
+            "hr": 0.8811163018190279,
+            "ci95_low": 0.35684550600172826,
+            "ci95_high": 2.1756360225186087,
+            "logrank_stat": 0.0645755206317335,
+            "logrank_p": 0.7994050624261686,
+            "median_high": 2.46411834,
+            "median_low": 2.1027143168
+          }
+        },
+        "RH": {
+          "n_patients": 20,
+          "n_high": 10,
+          "n_low": 10,
+          "os": {
+            "events": 13,
+            "hr": 0.76739142496939,
+            "ci95_low": 0.25316295143440637,
+            "ci95_high": 2.326128668432474,
+            "logrank_stat": 0.22014176812897523,
+            "logrank_p": 0.6389319194046768,
+            "median_high": 8.5094220008,
+            "median_low": 6.9980960856
+          },
+          "pfs": {
+            "events": 16,
+            "hr": 0.7824532251794089,
+            "ci95_low": 0.2919404458682148,
+            "ci95_high": 2.097116238118056,
+            "logrank_stat": 0.23900071042212437,
+            "logrank_p": 0.6249287876845118,
+            "median_high": 2.8255223632,
+            "median_low": 2.1027143168
+          }
+        }
       }
     }
   }

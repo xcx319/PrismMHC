@@ -1,0 +1,96 @@
+{
+  "name": "PrismMHC",
+  "version": "1.0.0",
+  "binding": [
+    {
+      "id": "v11",
+      "checkpoint": "binding/v11.pt",
+      "el_weight": 0.2,
+      "ba_weight": 0.0,
+      "family": "esmc",
+      "d_model": 960,
+      "hidden_dim": 256
+    },
+    {
+      "id": "v12",
+      "checkpoint": "binding/v12.pt",
+      "el_weight": 0.2,
+      "ba_weight": 0.0,
+      "family": "esmc",
+      "d_model": 960,
+      "hidden_dim": 256
+    },
+    {
+      "id": "prod_esmc300",
+      "checkpoint": "binding/prod_esmc300.pt",
+      "el_weight": 0.2,
+      "ba_weight": 0.0,
+      "family": "esmc",
+      "d_model": 960,
+      "hidden_dim": 256
+    },
+    {
+      "id": "prod_esm2_35m",
+      "checkpoint": "binding/prod_esm2_35m.pt",
+      "el_weight": 0.2,
+      "ba_weight": 0.0,
+      "family": "esm2",
+      "d_model": 480,
+      "hidden_dim": 256
+    },
+    {
+      "id": "esmc_spec",
+      "checkpoint": "binding/esmc_spec.pt",
+      "el_weight": 0.0,
+      "ba_weight": 0.3333333333333333,
+      "family": "esmc",
+      "d_model": 960,
+      "hidden_dim": 256
+    },
+    {
+      "id": "esm2_spec",
+      "checkpoint": "binding/esm2_spec.pt",
+      "el_weight": 0.0,
+      "ba_weight": 0.3333333333333333,
+      "family": "esm2",
+      "d_model": 480,
+      "hidden_dim": 256
+    },
+    {
+      "id": "a10k",
+      "checkpoint": "binding/a10k.pt",
+      "el_weight": 0.0,
+      "ba_weight": 0.08333333333333333,
+      "family": "esmc",
+      "d_model": 1152,
+      "hidden_dim": 256
+    },
+    {
+      "id": "b100k",
+      "checkpoint": "binding/b100k.pt",
+      "el_weight": 0.0,
+      "ba_weight": 0.08333333333333333,
+      "family": "esmc",
+      "d_model": 1152,
+      "hidden_dim": 256
+    },
+    {
+      "id": "c50k",
+      "checkpoint": "binding/c50k.pt",
+      "el_weight": 0.0,
+      "ba_weight": 0.08333333333333333,
+      "family": "esmc",
+      "d_model": 1152,
+      "hidden_dim": 256
+    },
+    {
+      "id": "esmc600_140k",
+      "checkpoint": "binding/esmc600_140k.pt",
+      "el_weight": 0.2,
+      "ba_weight": 0.08333333333333333,
+      "family": "esmc",
+      "d_model": 1152,
+      "hidden_dim": 256
+    }
+  ]
+}
